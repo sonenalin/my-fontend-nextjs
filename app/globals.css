@@ -24,3 +24,9 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+
+/* ใช้ตัวแปรจาก next/font/google */
+body {
+  font-family: var(--font-lao), sans-serif;
+}
